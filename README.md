@@ -1,6 +1,6 @@
 # memoe founding edition — standalone page
 
-Static one-pager for memoe (CommuteGeek Corp.), recreating https://memoe.co/ads. Built by Leo-McG. Live: https://leo-mcg.github.io/memoe/
+Static one-pager for memoe (CommuteGeek Corp.), recreating https://memoe.co/ads. Built by Leo-McG. Live: https://goodpagesstudio.github.io/memoe/
 
 - Plain HTML/CSS, no build step. Hosted on GitHub Pages from `main` (root). `.nojekyll` included.
 - `og.png` and `assets/` icons are copied from memoe.co.
